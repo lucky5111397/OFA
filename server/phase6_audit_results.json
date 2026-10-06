@@ -1,0 +1,19 @@
+{
+  "Responsive": {
+    "Desktop (1440x900)": "PASS",
+    "Desktop (1280x800)": "PASS",
+    "Laptop (1024x768)": "PASS",
+    "Tablet (768x1024)": "PASS",
+    "Mobile (430x932)": "PASS",
+    "Mobile (390x844)": "PASS"
+  },
+  "MobileWorkflow": "FAIL",
+  "Keyboard": "PASS",
+  "Modals": "PASS",
+  "DuplicateActions": "FAIL",
+  "ErrorRecovery": "PASS",
+  "Accessibility": "PASS",
+  "StateConsistency": "PASS",
+  "Performance": "PASS",
+  "Security": "PASS"
+}
